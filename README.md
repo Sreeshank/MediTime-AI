@@ -6,7 +6,9 @@ A reminder is set for 8 AM. The saved plan says **10 mg**, but a new prescriptio
 
 [![Watch MediTime AI on YouTube. The app compares a saved strength of 10 mg with a proposed 20 mg.](docs/images/meditime-demo.jpg)](https://youtu.be/qmORgj68BlY)
 
-**[Watch the demo on YouTube](https://youtu.be/qmORgj68BlY)** · [Try the demo](#try-the-demo) · [Build from source](#build-from-source) · [Test results](#test-results)
+[![Try live demo in your browser](https://img.shields.io/badge/Try_live_demo-Appetize-00796B?style=for-the-badge&logo=android&logoColor=white)](https://appetize.io/app/b_q4lqi4v5tjes4bd24antl4rtbe)
+
+**[Watch the demo on YouTube](https://youtu.be/qmORgj68BlY)** · [Demo walkthrough](#try-the-demo) · [Build from source](#build-from-source) · [Test results](#test-results)
 
 > [!IMPORTANT]
 > This hackathon prototype uses fictional examples and has not been clinically validated. A scan can misread a label or miss an instruction. Check unclear changes with a pharmacist or prescriber. The app cannot determine whether a medicine is safe to take.
@@ -38,9 +40,13 @@ A reminder is set for 8 AM. The saved plan says **10 mg**, but a new prescriptio
 
 ## Try the demo
 
-Use the [demo build](#build-from-source) on a dedicated Android test device or emulator. The sample data is fictional, but the alarms are real. The video calls the example patient Olivia. This build and the screenshots use Lakshmi.
+**[Launch MediTime AI in your browser](https://appetize.io/app/b_q4lqi4v5tjes4bd24antl4rtbe)** and select **Tap to Start**. Appetize streams an Android device over the internet. No APK download or Appetize account is required. Use only the included fictional samples and keep the browser session online.
 
-1. Turn on airplane mode and choose **Start family demo**.
+**To test offline**, install the [demo build](#build-from-source) on a dedicated Android device or emulator and turn on airplane mode. The app creates real alarms.
+
+The video calls the fictional patient Olivia. The demo and screenshots use Lakshmi.
+
+1. Choose **Start family demo**.
 2. Open **Scan → Updated**. Select **Veluna** and compare the recognized row with the printed page. Leave the incomplete **Zomira** entry unresolved.
 3. Check the proposed **10 mg → 20 mg** change. Select **Review replacement → Confirm**, then open **Medicines** to see the updated entry.
 4. Open **Scan → Packaging → Package**. Choose the Veluna line and the saved Veluna entry. The old carton should trigger both a strength mismatch and an expiry warning.
