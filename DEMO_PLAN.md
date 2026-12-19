@@ -1,0 +1,1 @@
+Use DEMO_SCRIPT.md. Test with fictional images only. The optional family recording and companion views are available in More. Select Telugu in profile preferences if a local voice is available. Check Android alarm permissions first.

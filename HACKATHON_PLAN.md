@@ -1,0 +1,1 @@
+Keep the 2.1 installation separate. Use the existing alarm, profile, audit, inventory and encrypted attachment infrastructure. Prioritize printed document review, confirmed schedule changes and local pattern analysis. Verify with fictional fixtures first. Do not build network features into the offline APK.
